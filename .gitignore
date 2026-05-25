@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.zip
+
+# Generated at run time (kept out of version control):
+/diagnostics/figures/
+/diagnostics/results/baselines/
+/diagnostics/results/component_ablation/
+/diagnostics/results/penalty_sweep/
+/diagnostics/results/robustness/
+/diagnostics/results/expert_prior/
+/diagnostics/results/offline_datasize/
+/diagnostics/results/deadend/
+/diagnostics/results/teammate_exact_eval/
+/diagnostics/results/bundle_c_masking/
+/cross_algorithm/data/
+/cross_algorithm/logs/
